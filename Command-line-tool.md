@@ -2,7 +2,7 @@
 
 ## Getting it
 
-On macOS, `brew install lprsrts/tap/fringe-cli` builds it from source, and each release has a prebuilt, signed and notarized `fringe-cli-<version>-aarch64-apple-darwin.tar.gz`. From the release after 0.3.0, each release also has unsigned archives for Linux (x86_64 and aarch64, glibc 2.35 or later) and Windows (x86_64): `fringe-cli-<version>-<target>.tar.gz` (Linux) or `.zip` (Windows), built and attached by `.github/workflows/cli.yml`. Unpack it and run `fringe-cli --help`. See [Installation](Installation).
+On macOS, `brew install lprsrts/tap/fringe-cli` builds it from source, and each release has a prebuilt, signed and notarized `fringe-cli-<version>-aarch64-apple-darwin.tar.gz`. From 0.4.0, each release also has unsigned archives for Linux (x86_64 and aarch64, glibc 2.35 or later) and Windows (x86_64): `fringe-cli-<version>-<target>.tar.gz` (Linux) or `.zip` (Windows), built and attached by `.github/workflows/cli.yml`. Unpack it and run `fringe-cli --help`. See [Installation](Installation).
 
 To build it yourself:
 

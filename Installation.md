@@ -22,7 +22,7 @@ it works offline. Each release also has a prebuilt `fringe-cli` tarball and
 ## Linux and Windows
 
 The app is macOS only, but `fringe-cli` runs on Linux (x86_64 and aarch64,
-glibc 2.35 or later) and Windows (x86_64). From the release after 0.3.0, download
+glibc 2.35 or later) and Windows (x86_64). From 0.4.0, download
 `fringe-cli-<version>-<target>.tar.gz` (Linux) or `.zip` (Windows) from
 [Releases](https://github.com/lprsrts/fringe/releases), unpack it and run
 `fringe-cli --help`. These builds are not signed. They are built and attached

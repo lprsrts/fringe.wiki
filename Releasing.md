@@ -7,7 +7,11 @@ Building for development is on [Building from source](Building-from-source).
    The tag is `v<Cargo.toml version>`: `scripts/release.sh` stops if that tag
    already exists, locally or on origin, and the CLI workflow refuses a release
    whose tag doesn't match `Cargo.toml`.
-2. Set `version` and `date-released` in `CITATION.cff`. Commit.
+2. Set `version` and `date-released` in `CITATION.cff`. Commit. Keep `license`
+   out of `CITATION.cff`: Zenodo's reader takes one license string and fails on
+   a list ("Citation metadata load failed", which is what happened to 0.4.0), so
+   Zenodo uses the license GitHub detects for the repo instead. Zenodo reads the
+   file at the release tag, so a fix only helps the next release.
 3. `scripts/release.sh`. It builds everything into `dist/` and prints the commands
    for the next steps.
 4. Tag and push:
@@ -55,7 +59,7 @@ x86_64 and aarch64 Linux (glibc 2.35 or later) and x86_64 Windows, uploads the
 three archives to the release, and merges their checksums into the release's
 `SHA256SUMS`, replacing any lines for the same files from an earlier run.
 Re-running the workflow for a release replaces its Linux and Windows assets.
-These archives are unsigned. They exist from the release after 0.3.0.
+These archives are unsigned. They exist from 0.4.0.
 
 ## Homebrew tap
 
